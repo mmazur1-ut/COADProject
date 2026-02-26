@@ -1,0 +1,91 @@
+id,difficulty,question,A,B,C,answer
+1,blue,What is 12 × 4?,48,44,52,A
+2,blue,Which is the largest ocean?,Atlantic,Pacific,Indian,B
+3,blue,What is 5²?,20,30,25,C
+4,blue,What gas do plants use for photosynthesis?,Carbon dioxide,Oxygen,Nitrogen,A
+5,blue,What is 15% of 100?,10,15,20,B
+6,blue,Who was the first U.S. President?,John Adams,Thomas Jefferson,George Washington,C
+7,blue,Which country is the Great Pyramid of Giza in?,Egypt,Greece,Italy,A
+8,blue,What is 200 ÷ 5?,30,40,50,B
+9,blue,What does a thermometer measure?,Air pressure,Wind speed,Temperature,C
+10,blue,Which layer protects Earth from UV rays?,Ozone layer,Troposphere,Core,A
+11,blue,What is 9 × 9?,72,81,90,B
+12,blue,What continent is Brazil in?,Africa,Asia,South America,C
+13,blue,What is 3/4 of 40?,30,25,35,A
+14,blue,Which organ controls your thoughts?,Liver,Brain,Stomach,B
+15,blue,What is 100 − 37?,67,73,63,C
+16,blue,What does “habitat” mean?,Animal’s home,Type of food,Type of sound,A
+17,blue,What is 18 × 2?,34,36,38,B
+18,blue,Which is a renewable energy source?,Coal,Oil,Wind,C
+19,blue,What is 64 ÷ 8?,8,6,10,A
+20,blue,What is the capital of the United States?,New York,"Washington, D.C.",Boston,B
+21,blue,What is 11 × 8?,80,96,88,C
+22,blue,What does “evaporation” mean?,Water turns to gas,Water turns to ice,Water disappears,A
+23,blue,What is 1/5 of 50?,5,10,15,B
+24,blue,What is the main gas in Earth’s atmosphere?,Oxygen,Carbon dioxide,Nitrogen,C
+25,blue,What does gravity do?,Pull objects down,Push up,Stop time,A
+26,blue,Who wrote the Declaration of Independence?,Benjamin Franklin,Thomas Jefferson,George Washington,B
+27,blue,What is 45 ÷ 9?,4,6,5,C
+28,blue,What does a compass show?,Direction,Speed,Distance,A
+29,blue,What is 14 × 3?,36,42,48,B
+30,blue,Which ocean is on the west coast of the U.S.?,Atlantic,Arctic,Pacific,C
+31,green,What is 5 + 4?,9,8,10,A
+32,green,Which animal has a long neck?,Camel,Giraffe,Horse,B
+33,green,What color do you get when you mix red and blue?,Orange,Brown,Purple,C
+34,green,What is 10 − 6?,4,3,5,A
+35,green,How many months are in one year?,10,12,11,B
+36,green,Which one is a reptile?,Frog,Rabbit,Snake,C
+37,green,Which shape has four sides?,Square,Triangle,Pentagon,A
+38,green,What is 6 + 7?,12,13,14,B
+39,green,Which food is usually cold?,Pizza,Soup,Ice cream,C
+40,green,How many sides does a square have?,4,3,5,A
+41,green,What do bees collect from flowers?,Leaves,Nectar,Seeds,B
+42,green,What number comes before 30?,28,31,29,C
+43,green,Which season comes after summer?,Fall,Winter,Spring,A
+44,green,What is 15 − 5?,9,10,11,B
+45,green,Which animal has a mane?,Tiger,Bear,Lion,C
+46,green,What is 8 + 2?,10,9,11,A
+47,green,Which animal can fly?,Rabbit,Bat,Squirrel,B
+48,green,How many hours are in one day?,12,48,24,C
+49,green,Which one is a mammal?,Whale,Shark,Octopus,A
+50,green,What is 9 − 3?,5,6,7,B
+51,green,What do you use to measure length?,Thermometer,Scale,Ruler,C
+52,green,What is 4 + 8?,12,11,13,A
+53,green,Which one is a fruit?,Carrot,Banana,Potato,B
+54,green,How many legs does a spider have?,6,10,8,C
+55,green,What is 7 + 5?,12,11,13,A
+56,green,Which one is a tool?,Backpack,Hammer,Blanket,B
+57,green,What is 20 − 4?,15,17,16,C
+58,green,Which planet do we live on?,Earth,Mars,Venus,A
+59,green,What is 3 × 2?,5,6,8,B
+60,green,Which one is frozen?,Juice,Bread,Ice cube,C
+61,red,Solve: 3x − 9 = 12,7,6,8,A
+62,red,What is the main purpose of the legislative branch?,Enforce laws,Make laws,Interpret laws,B
+63,red,What is the atomic number of carbon?,8,12,6,C
+64,red,What is 35% of 200?,70,60,75,A
+65,red,Who wrote “The Great Gatsby”?,Ernest Hemingway,F. Scott Fitzgerald,John Steinbeck,B
+66,red,What does GDP stand for?,General Domestic Production,Global Demand Price,Gross Domestic Product,C
+67,red,What is the Pythagorean theorem?,a² + b² = c²,a + b = c,a × b = c,A
+68,red,Which blood type is the universal donor?,AB positive,O negative,A positive,B
+69,red,What is 7/8 as a decimal?,0.78,0.87,0.875,C
+70,red,What does “inflation” mean?,Prices increase over time,Prices decrease,Money disappears,A
+71,red,What is the square root of 196?,12,14,16,B
+72,red,Who painted the Mona Lisa?,Michelangelo,Raphael,Leonardo da Vinci,C
+73,red,What amendment ended slavery?,13th,10th,15th,A
+74,red,What does DNA stand for?,Double Nitrogen Atom,Deoxyribonucleic Acid,Dynamic Nuclear Agent,B
+75,red,What is 2 ⁵ ?,16,64,32,C
+76,red,Which organ filters blood?,Kidney,Liver,Lung,A
+77,red,What is the boiling point of water in Fahrenheit?,180°F,212°F,100°F,B
+78,red,What is the capital of Canada?,Toronto,Montreal,Ottawa,C
+79,red,What does “mitosis” refer to?,Cell division,Digestion,Respiration,A
+80,red,What is 0.2 × 0.5?,0.01,0.1,1,B
+81,red,Who was the 16th U.S. President?,Andrew Jackson,Ulysses S. Grant,Abraham Lincoln,C
+82,red,What is the area formula for a circle?,π r²,2π r,π d,A
+83,red,What does “democracy” mean?,Rule by one person,Rule by the people,Rule by military,B
+84,red,What is 125 ÷ 25?,4,6,5,C
+85,red,What is the chemical symbol for iron?,Fe,Ir,In,A
+86,red,What is 8³?,256,512,64,B
+87,red,What is the main function of red blood cells?,Fight bacteria,Produce hormones,Carry oxygen,C
+88,red,What is the pH of a neutral solution?,7,0,14,A
+89,red,Who developed the theory of evolution by natural selection?,Isaac Newton,Charles Darwin,Galileo,B
+90,red,What is the largest organ in the human body?,Liver,Heart,Skin,C
